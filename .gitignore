@@ -13,3 +13,8 @@ build/
 *.egg-info/
 .pytest_cache/
 .mypy_cache/
+
+# local scratch / agent context
+.hermes-context.md
+fix_bot.py
+fix_main.py
